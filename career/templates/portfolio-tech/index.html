@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marco Ferri (Sample) — Backend &amp; Data Pipeline Engineer</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --surface: #161d24;
+      --surface-2: #1c242e;
+      --border: #26313d;
+      --text: #f1f5f9;
+      --muted: #8a99ad;
+      --soft: #cbd5e1;
+      --accent: #10b981;
+      --accent-dim: rgba(16, 185, 129, 0.14);
+      --ok: #10b981;
+      --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.62;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .sample-bar {
+      background: #020617;
+      border-bottom: 1px solid var(--border);
+      padding: 0.5rem 1rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .container { width: min(1000px, calc(100% - 2rem)); margin: 0 auto; }
+
+    header.top {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(8, 13, 24, 0.88);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 60px;
+      gap: 1rem;
+    }
+    .logo { font-weight: 700; color: var(--text); font-family: var(--font-mono); font-size: 0.95rem; }
+    .nav-links { display: flex; gap: 1.2rem; font-size: 0.9rem; }
+    .nav-links a { color: var(--soft); }
+
+    .hero { padding: 4.5rem 0 3.2rem; }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      background: var(--accent-dim);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-family: var(--font-mono);
+    }
+    .hero h1 {
+      margin: 1rem 0 0.7rem;
+      font-size: clamp(2rem, 4.5vw, 3.1rem);
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+    }
+    .hero p { max-width: 62ch; color: var(--soft); font-size: 1.06rem; margin: 0 0 1.6rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 16px;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .btn:hover { text-decoration: none; }
+    .btn-primary { background: var(--accent); color: #062019; }
+    .btn-ghost { background: var(--surface); color: var(--text); border-color: var(--border); }
+    .btn-ghost:hover { border-color: var(--accent); }
+
+    section { padding: 3rem 0; border-top: 1px solid var(--border); }
+    h2 { margin: 0 0 0.4rem; font-size: 1.55rem; font-weight: 600; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); margin: 0 0 1.5rem; }
+
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1.25rem; }
+    .filter-btn {
+      min-height: 44px;
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 16px;
+      font-size: 14px;
+      font-family: var(--font-mono);
+      cursor: pointer;
+    }
+    .filter-btn.active { background: var(--accent-dim); border-color: var(--accent); color: var(--accent); }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .card h3 { margin: 0; font-size: 1.1rem; }
+    .card p { margin: 0; color: var(--soft); font-size: 0.92rem; }
+    .metric { font-family: var(--font-mono); font-size: 0.82rem; color: var(--ok); }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: auto; padding-top: 0.5rem; }
+    .tag {
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      padding: 0.18rem 0.55rem;
+      border-radius: 6px;
+      background: var(--surface-2);
+      color: var(--soft);
+    }
+
+    .timeline { display: grid; gap: 1rem; }
+    .role-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.2rem 1.35rem;
+    }
+    .role-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; font-weight: 700; }
+    .role-meta { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); margin: 0.2rem 0 0.65rem; }
+    .role-card ul { margin: 0; padding-left: 1.2rem; color: var(--soft); font-size: 0.92rem; }
+    .role-card li { margin-bottom: 0.35rem; }
+
+    .contact-panel {
+      background: var(--surface);
+      border: 1px solid var(--accent);
+      border-radius: 12px;
+      padding: 1.8rem;
+    }
+
+    footer { padding: 2rem 0; color: var(--muted); font-size: 0.82rem; text-align: center; }
+
+    @media (max-width: 760px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sample-bar">
+    <span><strong>SAMPLE PORTFOLIO TEMPLATE (TECH TRACK)</strong> — Fictional profile data; customizable for your career in 24h.</span>
+    <a href="../../index.html">← Back to Job-Hunt Sprint Showcase</a>
+  </div>
+
+  <header class="top">
+    <div class="container nav-row">
+      <span class="logo">marco.ferri // dev</span>
+      <nav class="nav-links" aria-label="Portfolio navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" style="border-top:none;">
+      <span class="status-pill">Open to EU Remote / Hybrid Backend &amp; Data Roles</span>
+      <h1>Marco Ferri (Sample)</h1>
+      <p>
+        Backend &amp; Data Pipeline Engineer with 5+ years building fast Python ETL workflows, PostgreSQL reporting layers, and reliable REST/Webhook integrations. I focus on deterministic data quality and clean, zero-bloat systems.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#contact">Get in Touch</a>
+        <a class="btn btn-ghost" href="../../demos/resume-tech-after.html">View ATS Resume (PDF-Ready)</a>
+        <a class="btn btn-ghost" href="#projects">Inspect Projects</a>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Engineering Projects</h2>
+      <p class="sub">Sample case studies illustrating architecture, constraints, and measurable outcomes.</p>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects by domain">
+        <button class="filter-btn active" type="button" data-filter="all">All</button>
+        <button class="filter-btn" type="button" data-filter="data">Data / ETL</button>
+        <button class="filter-btn" type="button" data-filter="backend">Backend / APIs</button>
+      </div>
+
+      <div class="grid-2" id="projectGrid">
+        <article class="card" data-category="data">
+          <h3>Multi-Carrier Billing ETL Pipeline</h3>
+          <p>Replaced fragile legacy cron scripts with a deterministic Python + PostgreSQL ingestion service processing 180k daily freight rows with strict schema validation.</p>
+          <div class="metric">Impact: Batch runtime 42 min → 6 min (-86%)</div>
+          <div class="tags"><span class="tag">Python 3</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span></div>
+        </article>
+
+        <article class="card" data-category="backend">
+          <h3>Idempotent Webhook Ingestion Gateway</h3>
+          <p>Built a FastAPI ingestion layer handling CRM, payment, and ERP webhooks for 14 B2B tenants with dead-letter retry queues and structured event logs.</p>
+          <div class="metric">Impact: Zero lost webhook events across 3 releases</div>
+          <div class="tags"><span class="tag">FastAPI</span><span class="tag">Redis</span><span class="tag">AWS Lambda</span></div>
+        </article>
+
+        <article class="card" data-category="data">
+          <h3>Zero-Dependency Multi-Currency Ledger Normalizer</h3>
+          <p>Standalone Python stdlib CLI converting mixed US/EU dates, multi-currency exports, and duplicate rows into reconciled CSV, JSON, and OOXML workbooks.</p>
+          <div class="metric">Impact: Cut manual monthly cleanup by 9 hrs/week</div>
+          <div class="tags"><span class="tag">Python Stdlib</span><span class="tag">OOXML</span><span class="tag">CLI</span></div>
+        </article>
+
+        <article class="card" data-category="backend">
+          <h3>PostgreSQL Reporting Query Optimizer</h3>
+          <p>Analyzed slow warehouse aggregations, introduced composite partial indexes and nightly rollups, stabilizing customer-facing analytics under peak load.</p>
+          <div class="metric">Impact: p95 latency 4.8s → 0.6s</div>
+          <div class="tags"><span class="tag">SQL</span><span class="tag">PostgreSQL</span><span class="tag">EXPLAIN ANALYZE</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience Timeline</h2>
+      <p class="sub">Concise progression aligned with the downloadable ATS resume.</p>
+      <div class="timeline">
+        <div class="role-card">
+          <div class="role-top">
+            <span>Senior Backend &amp; Data Engineer — Northstar Freight Tech (Sample)</span>
+            <span>Jan 2024 – Present</span>
+          </div>
+          <div class="role-meta">Remote (EU) · Python · PostgreSQL · GitHub Actions</div>
+          <ul>
+            <li>Re-architected multi-carrier ingestion pipeline (-86% batch latency across 180k rows/day).</li>
+            <li>Built automated invoice reconciliation checks catching tax/subtotal mismatches before close.</li>
+          </ul>
+        </div>
+        <div class="role-card">
+          <div class="role-top">
+            <span>Software Engineer — Harbor Cloud Solutions (Sample)</span>
+            <span>May 2021 – Dec 2023</span>
+          </div>
+          <div class="role-meta">Milan, Italy · FastAPI · SQL · AWS</div>
+          <ul>
+            <li>Delivered 14 production B2B integrations and cut connector onboarding time from 3 days to 4 hours.</li>
+            <li>Reduced p95 analytics query times from 4.8s to 0.6s via targeted indexing.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack">
+      <h2>Core Technical Stack</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Backend &amp; Data</h3>
+          <div class="tags" style="margin-top:0;padding-top:0;">
+            <span class="tag">Python 3</span><span class="tag">PostgreSQL</span><span class="tag">BigQuery</span><span class="tag">FastAPI</span><span class="tag">Node.js</span><span class="tag">dbt</span><span class="tag">Airflow</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Infrastructure &amp; Quality</h3>
+          <div class="tags" style="margin-top:0;padding-top:0;">
+            <span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">Linux</span><span class="tag">AWS S3/Lambda</span><span class="tag">Pytest</span><span class="tag">REST/Webhooks</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact-panel">
+        <h2>Let's Talk About Your Engineering Role</h2>
+        <p class="sub" style="color:var(--soft);margin-bottom:1.1rem;">Available for technical interviews across EU/UK/US time zones. (Sample placeholder links below.)</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:marco.ferri.sample@example.com">marco.ferri.sample@example.com</a>
+          <a class="btn btn-ghost" href="../../demos/resume-tech-after.html">Open Printable ATS Resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Sample Tech Portfolio Template · Zero External Dependencies · Ready for GitHub Pages or Netlify Drop
+  </footer>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('.filter-btn');
+      var cards = document.querySelectorAll('#projectGrid .card');
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          buttons.forEach(function (b) { b.classList.toggle('active', b === btn); });
+          cards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            card.style.display = (filter === 'all' || cat === filter) ? 'flex' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

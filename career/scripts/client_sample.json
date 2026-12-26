@@ -1,0 +1,63 @@
+{
+  "track": "tech",
+  "lang": "en",
+  "full_name": "Elena Conti (Sample Client)",
+  "headline": "Full-Stack Python & Data Automation Engineer",
+  "location": "Bologna, Italy (EU Remote)",
+  "availability": "Open to EU Remote / Hybrid Roles — Jan 2027",
+  "email": "elena.conti.sample@example.com",
+  "linkedin": "https://www.linkedin.com/in/elena-conti-sample",
+  "github": "https://github.com/elena-conti-sample",
+  "summary": "Full-stack engineer with 4+ years automating B2B billing pipelines, internal reporting dashboards, and customer-facing web applications using Python, SQL, and modern JavaScript.",
+  "skills": {
+    "Languages & Data": ["Python 3", "SQL (PostgreSQL)", "JavaScript (ES2023)", "HTML5 / CSS3"],
+    "Automation & APIs": ["FastAPI", "REST / Webhooks", "ETL Pipelines", "Google Apps Script", "CSV / OOXML"],
+    "Delivery & Cloud": ["Docker", "GitHub Actions", "Linux", "Automated Testing"]
+  },
+  "experience": [
+    {
+      "title": "Software & Data Automation Engineer",
+      "company": "Nordic Ledger Systems (Sample)",
+      "location": "Remote (EU)",
+      "dates": "Feb 2024 – Present",
+      "stack": "Python · PostgreSQL · FastAPI · Docker",
+      "bullets": [
+        "Automated weekly multi-currency CSV normalization and reconciliation across 12 B2B partner feeds, cutting manual cleanup time by 8 hours/week.",
+        "Built deterministic invoice validation endpoints flagging tax/subtotal mismatches prior to monthly finance close.",
+        "Shipped automated regression checks in GitHub Actions covering [INSERT METRIC] edge-case input formats."
+      ]
+    },
+    {
+      "title": "Junior Full-Stack Developer",
+      "company": "Emilia Digital Logistics (Sample)",
+      "location": "Bologna, Italy",
+      "dates": "Sep 2021 – Jan 2024",
+      "stack": "JavaScript · Python · SQL · Google Apps Script",
+      "bullets": [
+        "Developed internal shipment exception dashboard used daily by 18 operations specialists.",
+        "Replaced manual spreadsheet copy-paste routines with scheduled Apps Script triggers, eliminating duplicate order alerts."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Multi-Currency CSV & Workbook Cleaner",
+      "category": "Data / ETL",
+      "description": "Zero-dependency Python CLI normalizing mixed EU/US dates, currency formats, and duplicates into formula-checked spreadsheets.",
+      "metric": "Cut monthly reconciliation prep by 8 hrs/wk"
+    },
+    {
+      "name": "Webhook Alert & Form Validator",
+      "category": "Backend / Automation",
+      "description": "Google Apps Script and REST webhook relay classifying incoming operational forms and highlighting duplicate invoice IDs in real time.",
+      "metric": ""
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. in Computer Science — University of Sample",
+      "dates": "2018 – 2021"
+    }
+  ],
+  "languages": "Italian (Native), English (Fluent — C1)"
+}

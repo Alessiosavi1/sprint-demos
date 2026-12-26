@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Alessio Savi">
+  <meta name="description" content="Solo developer 24h fixed-price demos: Data &amp; Year-End Spreadsheet Rescue + ATS Resume &amp; Live Web Portfolio Sprint (EN/IT).">
+  <title>Alessio Savi — Solo Developer Live Demos</title>
+  <style>
+    :root {
+      --bg: #0f1419; --card: #161d24; --border: #26313d; --border-hi: #364556;
+      --text: #f1f5f9; --soft: #cbd5e1; --muted: #8a99ad;
+      --emerald: #10b981; --cobalt: #1d4ed8;
+      --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+      background: var(--bg);
+      color: var(--text); font-family: var(--font); font-size: 16px; line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(980px, calc(100% - 32px)); margin: 0 auto; padding: 56px 0 40px; flex: 1; }
+    .meta { font-family: var(--mono); font-size: 13px; color: var(--muted); margin: 0 0 12px; }
+    h1 { margin: 0 0 12px; font-size: clamp(1.9rem, 4vw, 2.75rem); font-weight: 600; letter-spacing: -0.025em; line-height: 1.15; }
+    .lead { max-width: 62ch; color: var(--soft); margin: 0 0 32px; font-size: 17px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 32px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 24px; display: flex; flex-direction: column; gap: 12px;
+    }
+    .card:hover { border-color: var(--border-hi); }
+    .tag { font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .card h2 { margin: 0; font-size: 20px; font-weight: 600; line-height: 1.25; }
+    .card p { margin: 0; color: var(--soft); font-size: 15px; flex: 1; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 44px; min-width: 44px;
+      padding: 10px 20px; border-radius: 8px; font-weight: 600; font-size: 16px;
+      border: 1px solid transparent;
+    }
+    .btn-em { background: var(--emerald); color: #062019; }
+    .btn-co { background: var(--cobalt); color: #ffffff; }
+    .btn-outline { background: transparent; border-color: var(--border-hi); color: var(--soft); font-size: 15px; padding: 10px 16px; }
+    .btn-outline:hover { border-color: var(--emerald); color: #ffffff; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 24px; border-top: 1px solid var(--border); }
+    footer { text-align: center; padding: 24px 16px 32px; font-size: 14px; color: var(--muted); border-top: 1px solid var(--border); }
+    @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="meta">Solo Developer · Direct 24h Fixed-Price Sprints</p>
+    <h1>Alessio Savi — Live Interactive Demos</h1>
+    <p class="lead">
+      Inspect my working browser demos and sample deliverables directly below. Every project starts with a free mini-preview before payment via PayPal Invoice (Goods &amp; Services) or SEPA Instant (EUR).
+    </p>
+
+    <div class="grid">
+      <article class="card">
+        <span class="tag">Technical Data, Automation &amp; UI Rescue</span>
+        <h2>24h Data, Year-End Spreadsheet &amp; Automation Rescue</h2>
+        <p>
+          Interactive 40-row CSV cleaner (UK SA103 / US Sched-C), unstructured invoice math checker, Google Apps Script simulator, and De-AI UI polish comparison. Fixed tiers: $59 / $89 / $119 (€55 / €85 / €109 SEPA).
+        </p>
+        <div><a class="btn btn-em" href="./rescue/">Open Rescue Demo Hub →</a></div>
+      </article>
+
+      <article class="card">
+        <span class="tag">Bilingual EN + IT · Career Assets</span>
+        <h2>24h ATS-Friendly Resume + Custom Live Web Portfolio</h2>
+        <p>
+          Side-by-side Before → After ATS resume samples (1-page print-ready PDF + editable DOCX) paired with standalone responsive portfolio templates you own 100%. Tiers: $29 / $59 (€29 / €59 SEPA).
+        </p>
+        <div><a class="btn btn-co" href="./career/">Open Career Sprint Showcase →</a></div>
+      </article>
+    </div>
+
+    <div class="links">
+      <a class="btn btn-outline" href="mailto:alessiosavi1@gmail.com?subject=24h+Sprint+Inquiry">Email: alessiosavi1@gmail.com</a><a class="btn btn-outline" href="https://github.com/alessiosavi1" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </main>
+
+  <footer>
+    Built &amp; maintained solo by Alessio Savi. All demos use synthetic anonymized sample data.
+  </footer>
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample ATS Resume — Software &amp; Data Engineer (After Transformation)</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.45in 0.5in;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #e2e8f0;
+      color: #0f172a;
+      font-family: "Calibri", "Segoe UI", Arial, Helvetica, sans-serif;
+      font-size: 10.2pt;
+      line-height: 1.34;
+    }
+
+    .toolbar {
+      max-width: 8.5in;
+      margin: 14px auto 0;
+      padding: 10px 16px;
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 8px 8px 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 13px;
+    }
+
+    .toolbar-badge {
+      background: rgba(56, 189, 248, 0.16);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .btn-print {
+      background: #2563eb;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-weight: 600;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+
+    .btn-back {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 12.5px;
+      padding: 5px 10px;
+      border: 1px solid #334155;
+      border-radius: 6px;
+    }
+
+    .page {
+      width: 8.5in;
+      min-height: 11in;
+      margin: 0 auto 24px;
+      padding: 0.48in 0.55in;
+      background: #ffffff;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16);
+    }
+
+    header.resume-header {
+      border-bottom: 1.5pt solid #0f172a;
+      padding-bottom: 7pt;
+      margin-bottom: 10pt;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 19pt;
+      letter-spacing: 0.01em;
+      color: #0f172a;
+    }
+
+    .headline {
+      margin: 2pt 0 5pt;
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: #1e3a8a;
+    }
+
+    .contact-line {
+      font-size: 9.2pt;
+      color: #334155;
+    }
+
+    section {
+      margin-bottom: 9.5pt;
+    }
+
+    h2 {
+      margin: 0 0 4.5pt;
+      font-size: 10.4pt;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #0f172a;
+      border-bottom: 0.75pt solid #cbd5e1;
+      padding-bottom: 2pt;
+    }
+
+    p {
+      margin: 0 0 4pt;
+    }
+
+    .role {
+      margin-bottom: 7.5pt;
+    }
+
+    .role-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8pt;
+      font-weight: 700;
+    }
+
+    .role-sub {
+      display: flex;
+      justify-content: space-between;
+      font-size: 9.4pt;
+      color: #475569;
+      margin-bottom: 2.5pt;
+    }
+
+    ul {
+      margin: 2pt 0 0;
+      padding-left: 15pt;
+    }
+
+    li {
+      margin-bottom: 2.5pt;
+    }
+
+    .skills-list p {
+      margin-bottom: 2.2pt;
+    }
+
+    .sample-footnote {
+      margin-top: 8pt;
+      padding-top: 5pt;
+      border-top: 0.5pt dashed #cbd5e1;
+      font-size: 8.2pt;
+      color: #64748b;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+
+      .toolbar {
+        display: none !important;
+      }
+
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div>
+      <span class="toolbar-badge">SAMPLE TRANSFORMATION · ANONYMIZED DEMO PROFILE</span>
+      <span style="margin-left:8px;color:#cbd5e1;">Single-column ATS-friendly layout (1 page)</span>
+    </div>
+    <div class="toolbar-actions">
+      <a class="btn-back" href="../index.html">← Back to Showcase</a>
+      <button class="btn-print" type="button" onclick="window.print()">Print / Save as ATS PDF</button>
+    </div>
+  </div>
+
+  <main class="page">
+    <header class="resume-header">
+      <h1>MARCO FERRI (SAMPLE PROFILE)</h1>
+      <div class="headline">Backend &amp; Data Pipeline Engineer · Python · SQL · Cloud Automation</div>
+      <div class="contact-line">
+        Milan, Italy (EU Remote / Hybrid) · marco.ferri.sample@example.com · github.com/sample-mferri · linkedin.com/in/sample-mferri
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Backend and data engineer with 5+ years building reliable Python ETL pipelines, PostgreSQL reporting systems, and REST APIs for B2B SaaS and logistics platforms. Focused on automated reconciliation, query optimization, and maintainable zero-downtime releases.
+      </p>
+    </section>
+
+    <section class="skills-list">
+      <h2>Technical Skills</h2>
+      <p><strong>Languages &amp; Data:</strong> Python 3, SQL (PostgreSQL, BigQuery), JavaScript (Node.js), TypeScript, Bash</p>
+      <p><strong>Data Engineering &amp; APIs:</strong> ETL/ELT Pipelines, FastAPI, REST &amp; Webhooks, dbt, Airflow, Pandas, CSV/JSON/XML Parsing</p>
+      <p><strong>Cloud &amp; Delivery:</strong> Docker, GitHub Actions CI/CD, Linux, AWS (S3, Lambda, RDS), Automated Unit &amp; Integration Testing</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="role">
+        <div class="role-head">
+          <span>Senior Backend &amp; Data Engineer — Northstar Freight Tech (Sample Co.)</span>
+          <span>Jan 2024 – Present</span>
+        </div>
+        <div class="role-sub">
+          <span>Remote (EU)</span>
+          <span>Python · PostgreSQL · Docker · GitHub Actions</span>
+        </div>
+        <ul>
+          <li>Re-architected multi-carrier billing ingestion pipeline in Python and PostgreSQL, cutting nightly batch runtime from 42 minutes to 6 minutes (-86%) across 180k daily rows.</li>
+          <li>Implemented deterministic invoice reconciliation checks (subtotal + tax validation), automatically flagging billing discrepancies before finance close and reducing manual spreadsheet reviews by 9 hours/week.</li>
+          <li>Standardized GitHub Actions CI checks with automated pytest regression fixtures, lowering production data-parser regressions to zero across 3 quarterly releases.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-head">
+          <span>Software Engineer (Data &amp; Integrations) — Harbor Cloud Solutions (Sample Co.)</span>
+          <span>May 2021 – Dec 2023</span>
+        </div>
+        <div class="role-sub">
+          <span>Milan, Italy</span>
+          <span>Python · FastAPI · SQL · AWS Lambda</span>
+        </div>
+        <ul>
+          <li>Built webhook ingestion services integrating CRM, billing, and ERP endpoints for 14 B2B customer accounts with idempotent retry queues and structured JSON logging.</li>
+          <li>Optimized slow PostgreSQL reporting queries via composite indexing and materialized summaries, reducing p95 dashboard load times from 4.8s to 0.6s.</li>
+          <li>Authored clear runbooks and onboarding scripts that cut new-connector setup time from 3 days to under 4 hours.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-head">
+          <span>Junior Python Developer — Solis Retail Analytics (Sample Co.)</span>
+          <span>Sep 2019 – Apr 2021</span>
+        </div>
+        <div class="role-sub">
+          <span>Turin, Italy</span>
+          <span>Python · SQL · Excel Automation</span>
+        </div>
+        <ul>
+          <li>Automated weekly multi-store sales CSV cleaning and anomaly exports, eliminating manual copy-paste reporting errors across 22 retail locations.</li>
+          <li>Maintained internal SQL reporting views and partner SFTP ingestion scripts with automated alert emails on schema drift.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Technical Projects</h2>
+      <ul>
+        <li><strong>Multi-Currency Ledger Normalizer (Python Stdlib):</strong> Zero-dependency CLI parsing mixed US/EU date formats, multi-currency decimals, and duplicate rows into formula-checked OOXML workbooks.</li>
+        <li><strong>Webhook Reliability Harness (Node.js / FastAPI):</strong> Idempotent event replay and schema validator used to verify external API payloads prior to warehouse ingestion.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education &amp; Languages</h2>
+      <div class="role-head">
+        <span>B.Sc. in Computer Engineering — Politecnico di Sample</span>
+        <span>2016 – 2019</span>
+      </div>
+      <p style="margin-top:3pt;"><strong>Languages:</strong> Italian (Native), English (Fluent — C1 professional working proficiency)</p>
+    </section>
+
+    <div class="sample-footnote">
+      Demo Notice: Fictional sample data used solely to illustrate ATS-friendly single-column hierarchy and quantified phrasing. Client resumes strictly use verified client-supplied experience and metrics (or [INSERT METRIC] placeholders until confirmed).
+    </div>
+  </main>
+</body>
+</html>

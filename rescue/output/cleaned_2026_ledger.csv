@@ -1,0 +1,38 @@
+Date_ISO,Source,Reference_ID,Description,Original_Amount,Currency,FX_Rate_USD,Amount_USD,Category,UK_SA103_Bucket,US_SchedC_Line,Needs_Review,Notes
+2026-01-05,Stripe,ch_3Qx01A,Client Retainer - Northstar Labs,1450.00,USD,1.00,1450.00,Gross Receipts / Turnover,SA103: Turnover / Business income,Schedule C: Line 1 Gross receipts,NO,Invoice #2026-001
+2026-01-05,Stripe,fee_3Qx01A,Stripe Processing Fee - ch_3Qx01A,-42.35,USD,1.00,-42.35,Payment & Bank Fees,"SA103: Bank, credit & financial charges",Schedule C: Line 10 / Bank charges,NO,Auto-deducted fee
+2026-01-06,UK_Bank,BACS-9012,GITHUB INC SUBSCRIPTION,-16.00,GBP,1.27,-20.32,Software & Cloud SaaS,SA103: Office / software subscriptions,Schedule C: Line 18 Office expense,NO,Monthly Pro plan
+2026-01-09,PayPal,PP-88201,Payment from Beacon Digital LLC,850.00,USD,1.00,850.00,Gross Receipts / Turnover,SA103: Turnover / Business income,Schedule C: Line 1 Gross receipts,NO,Sprint milestone 1
+2026-01-09,PayPal,PP-88201-F,PayPal Fee - Goods & Services,-29.75,USD,1.00,-29.75,Payment & Bank Fees,"SA103: Bank, credit & financial charges",Schedule C: Line 10 / Bank charges,NO,Merchant fee
+2026-01-14,EU_Bank,SEPA-4410,HETZNER ONLINE GMBH,-24.50,EUR,1.08,-26.46,Software & Cloud SaaS,SA103: Office / software subscriptions,Schedule C: Line 18 Office expense,NO,Cloud VPS hosting
+2026-01-22,US_Card,TXN-1008,Google Workspace Business Std,-14.40,USD,1.00,-14.40,Software & Cloud SaaS,SA103: Office / software subscriptions,Schedule C: Line 18 Office expense,NO,Email & Drive
+2026-01-28,UK_Bank,DD-5510,VODAFONE BUSINESS FIBER,-42.00,GBP,1.27,-53.34,Telecoms & Office Utilities,"SA103: Phone, internet & office",Schedule C: Line 25 Utilities,NO,Office internet
+2026-02-03,Stripe,ch_3Qx09B,Etsy Shop Payout - Digital Pack,320.00,USD,1.00,320.00,Gross Receipts / Turnover,SA103: Turnover / Business income,Schedule C: Line 1 Gross receipts,NO,Jan batch
+2026-02-03,Stripe,fee_3Qx09B,Stripe Processing Fee - ch_3Qx09B,-9.58,USD,1.00,-9.58,Payment & Bank Fees,"SA103: Bank, credit & financial charges",Schedule C: Line 10 / Bank charges,NO,Processing fee
+2026-02-11,US_Card,TXN-1044,META ADS * CAMPAIGN Q1,-115.00,USD,1.00,-115.00,Advertising & Marketing,SA103: Advertising & marketing,Schedule C: Line 8 Advertising,NO,Lead gen test
+2026-02-14,EU_Bank,SEPA-4492,TRAINLINE EU - CLIENT MTG,-68.00,EUR,1.08,-73.44,Travel & Transport,"SA103: Car, van & travel expenses",Schedule C: Line 24a Travel,NO,Milan-Turin rail
+2026-02-18,PayPal,PP-88940,REFUND - Partial Credit Beacon Digital,-150.00,USD,1.00,-150.00,Refunds & Returns,SA103: Sales returns / contra-expense,Schedule C: Line 2 Returns & allowances,NO,Scope adjustment
+2026-02-22,UK_Bank,CARD-771,APPLE STORE - USB-C DOCK,-79.00,GBP,1.27,-100.33,Hardware & Equipment,SA103: Office & IT equipment,Schedule C: Line 22 Supplies,NO,Desk hardware
+2026-02-28,US_Card,TXN-1091,FIGMA PROFESSIONAL PLAN,-15.00,USD,1.00,-15.00,Software & Cloud SaaS,SA103: Office / software subscriptions,Schedule C: Line 18 Office expense,NO,Design tool
+2026-03-04,Stripe,ch_3Qx21C,Website Performance Audit - Harbor Co,640.00,USD,1.00,640.00,Gross Receipts / Turnover,SA103: Turnover / Business income,Schedule C: Line 1 Gross receipts,NO,Invoice #2026-004
+2026-03-04,Stripe,fee_3Qx21C,Stripe Processing Fee - ch_3Qx21C,-18.86,USD,1.00,-18.86,Payment & Bank Fees,"SA103: Bank, credit & financial charges",Schedule C: Line 10 / Bank charges,NO,Auto-deducted fee
+2026-03-11,EU_Bank,SEPA-4577,AVV. ROSSI LEGAL - CONTRACT REVIEW,-180.00,EUR,1.08,-194.40,Legal & Subcontractor Fees,SA103: Legal & professional costs,Schedule C: Line 17 Legal & professional,NO,MSA review
+2026-03-19,US_Card,TXN-1155,AMAZON WEB SERVICES EMEA,-38.45,USD,1.00,-38.45,Software & Cloud SaaS,SA103: Office / software subscriptions,Schedule C: Line 18 Office expense,NO,S3 & Lambda
+2026-03-25,US_Card,TXN-1180,POS DEBIT 8841 UNKNOWN VENDOR,-64.20,USD,1.00,-64.20,Uncategorized — Review Required,SA103: Pending manual review,Schedule C: Pending manual review,YES,Check paper receipt
+2026-04-02,PayPal,PP-89412,Consulting - Evergreen Retail,1120.00,USD,1.00,1120.00,Gross Receipts / Turnover,SA103: Turnover / Business income,Schedule C: Line 1 Gross receipts,NO,Invoice #2026-006
+2026-04-02,PayPal,PP-89412-F,PayPal Fee - Cross-Border G&S,-48.62,USD,1.00,-48.62,Payment & Bank Fees,"SA103: Bank, credit & financial charges",Schedule C: Line 10 / Bank charges,NO,Merchant fee
+2026-04-09,UK_Bank,BACS-9401,ADOBE CREATIVE CLOUD,-56.98,GBP,1.27,-72.36,Software & Cloud SaaS,SA103: Office / software subscriptions,Schedule C: Line 18 Office expense,NO,Monthly license
+2026-04-15,EU_Bank,SEPA-4680,Client Payment - Atelier Nord GmbH,950.00,EUR,1.08,1026.00,Gross Receipts / Turnover,SA103: Turnover / Business income,Schedule C: Line 1 Gross receipts,NO,SEPA transfer
+2026-04-22,US_Card,TXN-1231,UBER TRIP - AIRPORT CLIENT VISIT,-44.80,USD,1.00,-44.80,Travel & Transport,"SA103: Car, van & travel expenses",Schedule C: Line 24a Travel,NO,Airport transfer
+2026-05-03,US_Card,TXN-1290,OPENAI API USAGE,-22.10,USD,1.00,-22.10,Software & Cloud SaaS,SA103: Office / software subscriptions,Schedule C: Line 18 Office expense,NO,Dev API billing
+2026-05-12,UK_Bank,CARD-812,AMAZON UK - ERGONOMIC MOUSE,-54.50,GBP,1.27,-69.22,Hardware & Equipment,SA103: Office & IT equipment,Schedule C: Line 22 Supplies,NO,Office hardware
+2026-05-19,EU_Bank,SEPA-4799,MAILCHIMP MARKETING STANDARD,-29.00,EUR,1.08,-31.32,Advertising & Marketing,SA103: Advertising & marketing,Schedule C: Line 8 Advertising,NO,Newsletter tool
+2026-06-01,Stripe,ch_3Qx55D,Automation Sprint - Solis Logistics,1280.00,USD,1.00,1280.00,Gross Receipts / Turnover,SA103: Turnover / Business income,Schedule C: Line 1 Gross receipts,NO,Invoice #2026-009
+2026-06-01,Stripe,fee_3Qx55D,Stripe Processing Fee - ch_3Qx55D,-37.42,USD,1.00,-37.42,Payment & Bank Fees,"SA103: Bank, credit & financial charges",Schedule C: Line 10 / Bank charges,NO,Auto-deducted fee
+2026-06-08,US_Card,TXN-1360,AMAZON MARKETPLACE REFUND,54.50,USD,1.00,54.50,Refunds & Returns,SA103: Sales returns / contra-expense,Schedule C: Line 2 Returns & allowances,NO,Returned damaged item
+2026-06-17,UK_Bank,BACS-9822,UPWORK CONTRACTOR - QA REVIEW,-145.00,GBP,1.27,-184.15,Legal & Subcontractor Fees,SA103: Legal & professional costs,Schedule C: Line 17 Legal & professional,NO,External QA help
+2026-06-24,EU_Bank,SEPA-4911,WISE BANK WIRE FEE,-4.85,EUR,1.08,-5.24,Payment & Bank Fees,"SA103: Bank, credit & financial charges",Schedule C: Line 10 / Bank charges,NO,Bank transfer fee
+2026-07-02,PayPal,PP-90120,Data Cleanup Project - Copperline,490.00,USD,1.00,490.00,Gross Receipts / Turnover,SA103: Turnover / Business income,Schedule C: Line 1 Gross receipts,NO,Invoice #2026-011
+2026-07-02,PayPal,PP-90120-F,PayPal Fee - Goods & Services,-17.55,USD,1.00,-17.55,Payment & Bank Fees,"SA103: Bank, credit & financial charges",Schedule C: Line 10 / Bank charges,NO,Merchant fee
+2026-07-18,UK_Bank,CARD-905,WIRE REF 9912 MISC TRANSFER,-110.00,GBP,1.27,-139.70,Uncategorized — Review Required,SA103: Pending manual review,Schedule C: Pending manual review,YES,Verify business split
+2026-07-29,US_Card,TXN-1488,CLOUDFLARE PRO + DOMAIN RENEWAL,-34.99,USD,1.00,-34.99,Software & Cloud SaaS,SA103: Office / software subscriptions,Schedule C: Line 18 Office expense,NO,Infrastructure

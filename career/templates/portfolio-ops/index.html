@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claire Bennett (Sample) — Product Operations &amp; Growth Lead</title>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --ink-soft: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --teal: #0f766e;
+      --teal-soft: #f0fdfa;
+      --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --font-serif: Georgia, "Times New Roman", serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .sample-bar {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 0.5rem 1rem;
+      font-size: 0.8rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .sample-bar a { color: #93c5fd; }
+
+    .container { width: min(980px, calc(100% - 2rem)); margin: 0 auto; }
+
+    header.nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(250, 249, 246, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 62px;
+      gap: 1rem;
+    }
+    .brand { font-family: var(--font-serif); font-size: 1.15rem; font-weight: 700; color: var(--ink); }
+    .links { display: flex; gap: 1.3rem; font-size: 0.92rem; }
+    .links a { color: var(--ink-soft); font-weight: 500; }
+
+    .hero { padding: 4.2rem 0 3.2rem; }
+    .eyebrow {
+      display: inline-block;
+      padding: 0.25rem 0.72rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 4.4vw, 3.2rem);
+      line-height: 1.15;
+      margin: 0.9rem 0 0.8rem;
+      max-width: 18ch;
+    }
+    .hero p { max-width: 62ch; color: var(--ink-soft); font-size: 1.07rem; margin: 0 0 1.6rem; }
+
+    .btn-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.7rem 1.25rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid transparent;
+    }
+    .btn:hover { text-decoration: none; }
+    .btn-primary { background: var(--ink); color: #ffffff; }
+    .btn-outline { background: var(--surface); color: var(--ink); border-color: #cbd5e1; }
+
+    .metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 2.2rem;
+    }
+    .stat {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+    }
+    .stat strong { display: block; font-size: 1.55rem; color: var(--accent); letter-spacing: -0.02em; }
+    .stat span { font-size: 0.85rem; color: var(--muted); }
+
+    section { padding: 3rem 0; border-top: 1px solid var(--border); }
+    h2 { font-family: var(--font-serif); font-size: 1.7rem; margin: 0 0 0.35rem; }
+    .section-sub { color: var(--muted); margin: 0 0 1.5rem; }
+
+    .cases { display: grid; gap: 1.15rem; }
+    .case-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.45rem;
+    }
+    .case-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.18rem 0.55rem;
+      border-radius: 6px;
+      background: var(--teal-soft);
+      color: var(--teal);
+      margin-bottom: 0.5rem;
+    }
+    .case-card h3 { margin: 0 0 0.65rem; font-size: 1.18rem; }
+    .par-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.9rem; }
+    .par-box { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 0.8rem 0.9rem; }
+    .par-box strong { display: block; font-size: 0.78rem; text-transform: uppercase; color: var(--muted); margin-bottom: 0.25rem; }
+    .par-box p { margin: 0; font-size: 0.89rem; color: var(--ink-soft); }
+
+    .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .skill-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; }
+    .skill-card h3 { margin: 0 0 0.5rem; font-size: 1.04rem; }
+    .pills { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .pill { font-size: 0.8rem; padding: 0.22rem 0.6rem; border-radius: 999px; background: var(--bg); border: 1px solid var(--border); color: var(--ink-soft); }
+
+    .cta {
+      background: var(--ink);
+      color: #f8fafc;
+      border-radius: 14px;
+      padding: 2rem;
+    }
+    .cta h2 { color: #ffffff; }
+    .cta p { color: #cbd5e1; margin: 0.4rem 0 1.2rem; }
+    .cta .btn-primary { background: #ffffff; color: var(--ink); }
+    .cta .btn-outline { background: transparent; color: #ffffff; border-color: #475569; }
+
+    footer { padding: 2rem 0; color: var(--muted); font-size: 0.82rem; text-align: center; }
+
+    @media (max-width: 780px) {
+      .metrics-strip, .par-grid, .skills-grid { grid-template-columns: 1fr; }
+      .links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sample-bar">
+    <span><strong>SAMPLE PORTFOLIO TEMPLATE (OPS / PRODUCT TRACK)</strong> — Fictional sample profile; customizable in 24h.</span>
+    <a href="../../index.html">← Back to Job-Hunt Sprint Showcase</a>
+  </div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <span class="brand">Claire Bennett</span>
+      <nav class="links" aria-label="Portfolio navigation">
+        <a href="#cases">Case Studies</a>
+        <a href="#playbooks">Playbooks &amp; Tools</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" style="border-top:none;">
+      <span class="eyebrow">Product Operations · Lifecycle Growth · B2B SaaS</span>
+      <h1>Turning complex customer operations into measurable growth.</h1>
+      <p>
+        I help B2B SaaS organizations streamline onboarding, clean up CRM data, and align Product, Sales, and Support around clear weekly metrics. (Sample portfolio content illustrating executive case-study presentation.)
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#contact">Schedule a Conversation</a>
+        <a class="btn btn-outline" href="../../demos/resume-ops-after.html">View ATS Resume (PDF-Ready)</a>
+      </div>
+
+      <div class="metrics-strip">
+        <div class="stat">
+          <strong>+16 pp</strong>
+          <span>30-day workspace activation lift (51% → 67%)</span>
+        </div>
+        <div class="stat">
+          <strong>9h → 45m</strong>
+          <span>Sales first-response time after CRM cleanup</span>
+        </div>
+        <div class="stat">
+          <strong>6 hrs/wk</strong>
+          <span>Executive reporting prep eliminated via unified KPI scorecard</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="cases">
+      <h2>Selected Case Studies</h2>
+      <p class="section-sub">Structured in Problem → Action → Measured Result format for hiring managers.</p>
+
+      <div class="cases">
+        <article class="case-card">
+          <span class="case-tag">SaaS Onboarding · Evergreen Workspace (Sample)</span>
+          <h3>Redesigning Multi-Tier B2B Customer Onboarding</h3>
+          <div class="par-grid">
+            <div class="par-box">
+              <strong>Problem</strong>
+              <p>Nearly half of new SMB accounts stalled during initial data import, overloading Support with ad-hoc setup tickets.</p>
+            </div>
+            <div class="par-box">
+              <strong>Action</strong>
+              <p>Mapped drop-off cohorts, shipped guided CSV setup templates, and built automated Day-3/Day-10 HubSpot nudges.</p>
+            </div>
+            <div class="par-box">
+              <strong>Measured Result</strong>
+              <p>Lifted 30-day activation from 51% to 67% (+16 pp) and cut import abandonment by 31% within two quarters.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <span class="case-tag">RevOps &amp; CRM · Beacon Commerce (Sample)</span>
+          <h3>48k-Record CRM Deduplication &amp; Lead-Routing Overhaul</h3>
+          <div class="par-grid">
+            <div class="par-box">
+              <strong>Problem</strong>
+              <p>Duplicate leads and 14 inconsistent UTM labels delayed rep assignment and broke monthly board attribution.</p>
+            </div>
+            <div class="par-box">
+              <strong>Action</strong>
+              <p>Deduplicated 48,000 CRM records, consolidated attribution into 5 clean channels, and automated instant territory routing.</p>
+            </div>
+            <div class="par-box">
+              <strong>Measured Result</strong>
+              <p>Cut average first-response time from 9 hours to 45 minutes and increased SMB trial-to-paid conversion by 19%.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="playbooks">
+      <h2>Core Playbooks &amp; Tooling</h2>
+      <p class="section-sub">Operational systems ready to deploy from day one.</p>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Operations &amp; Growth Frameworks</h3>
+          <div class="pills">
+            <span class="pill">B2B Onboarding Design</span>
+            <span class="pill">Lifecycle CRM</span>
+            <span class="pill">RevOps Scorecards</span>
+            <span class="pill">Launch Readiness SOPs</span>
+            <span class="pill">SLA Governance</span>
+            <span class="pill">Cohort Funnel Diagnostics</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Platforms &amp; Analytics</h3>
+          <div class="pills">
+            <span class="pill">HubSpot CRM</span>
+            <span class="pill">Salesforce</span>
+            <span class="pill">Looker / Power BI</span>
+            <span class="pill">SQL &amp; Google Sheets</span>
+            <span class="pill">Notion &amp; Jira</span>
+            <span class="pill">Make / Zapier</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="cta">
+        <h2>Exploring Senior Product Ops or Growth Ops Roles</h2>
+        <p>Based in London (UK / EU Remote &amp; Hybrid). Sample placeholder links shown below.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="mailto:claire.bennett.sample@example.com">claire.bennett.sample@example.com</a>
+          <a class="btn btn-outline" href="../../demos/resume-ops-after.html">Open Printable ATS Resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Sample Ops &amp; Product Portfolio Template · Zero External Dependencies · Ready for GitHub Pages or Netlify Drop
+  </footer>
+</body>
+</html>

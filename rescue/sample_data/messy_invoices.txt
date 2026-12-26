@@ -1,0 +1,55 @@
+==================================================
+NORTHSTAR CLOUD INFRASTRUCTURE INC.
+INVOICE # NS-2026-0412
+Issued Date: 2026-03-14
+Bill To: Sample Solo Business Client
+Currency: USD
+Items:
+  - Managed Postgres Cluster (Mar 2026)     $180.00
+  - Automated Backup Storage (200 GB)        $40.00
+Subtotal:       $220.00
+Sales Tax (8%):  $17.60
+TOTAL DUE:      $237.60
+Status: PAID
+==================================================
+
+--- Forwarded Receipt ---
+Vendor: Hetzner Online GmbH
+INV NO: HETZ-992104
+Date: 02/04/2026
+Line 1: Dedicated Cloud Server CPX31   EUR 42,50
+Line 2: Floating IPv4 Address          EUR  5,00
+Net Amount: €47,50
+VAT (19%): €9,03
+Grand Total: €56,53
+Payment Method: SEPA Direct Debit
+--------------------------------------------------
+
+HARBOR DESIGN TOOLS LTD (UK)
+Receipt ID: HDT-2026-771
+Invoice Date: 19-May-2026
+  Annual Prototyping License (1 Seat)    £140.00
+  Export Plugin Add-on                    £20.00
+Sub-Total: £160.00
+VAT (20%): £32.00
+Amount Paid: £192.00
+
+==================================================
+SOLIS LOGISTICS & FREIGHT CO.
+Invoice #: INV-2026-884
+Date: 2026-06-11
+Description: Q2 Prototype Hardware Shipping + Packaging
+Subtotal: $620.00
+Tax (8%): $49.60
+TOTAL DUE: $679.60
+Note: Check carrier fuel surcharge line!
+==================================================
+
+BRIGHTPATH LEGAL CONSULTING LLP
+Invoice Number: BPL-0049
+Issued: 2026-07-03
+Service: Client Service Agreement Review (Fixed Fee)
+Net Amount: $450.00
+Tax (0%): $0.00
+Grand Total: $450.00
+Status: PAID

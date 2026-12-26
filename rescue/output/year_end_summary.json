@@ -1,0 +1,140 @@
+{
+  "disclaimer": "Technical data parsing, PDF/CSV conversion, and spreadsheet organization only \u2014 not certified tax, legal, or accounting advice.",
+  "input_file": "messy_2026_transactions.csv",
+  "raw_rows_read": 40,
+  "clean_rows_written": 37,
+  "duplicates_removed_count": 3,
+  "uncategorized_flagged_count": 2,
+  "reference_fx_rates_to_usd": {
+    "USD": 1.0,
+    "EUR": 1.08,
+    "GBP": 1.27
+  },
+  "totals_usd": {
+    "gross_positive_inflows": 7230.5,
+    "total_negative_outflows": -1673.35,
+    "net_reconciled_total": 5557.15,
+    "reconciliation_delta": 0.0,
+    "reconciled_ok": true
+  },
+  "categories": [
+    {
+      "category": "Gross Receipts / Turnover",
+      "uk_sa103": "SA103: Turnover / Business income",
+      "us_sched_c": "Schedule C: Line 1 Gross receipts",
+      "count": 8,
+      "total_usd": 7176.0
+    },
+    {
+      "category": "Telecoms & Office Utilities",
+      "uk_sa103": "SA103: Phone, internet & office",
+      "us_sched_c": "Schedule C: Line 25 Utilities",
+      "count": 1,
+      "total_usd": -53.34
+    },
+    {
+      "category": "Refunds & Returns",
+      "uk_sa103": "SA103: Sales returns / contra-expense",
+      "us_sched_c": "Schedule C: Line 2 Returns & allowances",
+      "count": 2,
+      "total_usd": -95.5
+    },
+    {
+      "category": "Travel & Transport",
+      "uk_sa103": "SA103: Car, van & travel expenses",
+      "us_sched_c": "Schedule C: Line 24a Travel",
+      "count": 2,
+      "total_usd": -118.24
+    },
+    {
+      "category": "Advertising & Marketing",
+      "uk_sa103": "SA103: Advertising & marketing",
+      "us_sched_c": "Schedule C: Line 8 Advertising",
+      "count": 2,
+      "total_usd": -146.32
+    },
+    {
+      "category": "Hardware & Equipment",
+      "uk_sa103": "SA103: Office & IT equipment",
+      "us_sched_c": "Schedule C: Line 22 Supplies",
+      "count": 2,
+      "total_usd": -169.55
+    },
+    {
+      "category": "Uncategorized \u2014 Review Required",
+      "uk_sa103": "SA103: Pending manual review",
+      "us_sched_c": "Schedule C: Pending manual review",
+      "count": 2,
+      "total_usd": -203.9
+    },
+    {
+      "category": "Payment & Bank Fees",
+      "uk_sa103": "SA103: Bank, credit & financial charges",
+      "us_sched_c": "Schedule C: Line 10 / Bank charges",
+      "count": 8,
+      "total_usd": -209.37
+    },
+    {
+      "category": "Software & Cloud SaaS",
+      "uk_sa103": "SA103: Office / software subscriptions",
+      "us_sched_c": "Schedule C: Line 18 Office expense",
+      "count": 8,
+      "total_usd": -244.08
+    },
+    {
+      "category": "Legal & Subcontractor Fees",
+      "uk_sa103": "SA103: Legal & professional costs",
+      "us_sched_c": "Schedule C: Line 17 Legal & professional",
+      "count": 2,
+      "total_usd": -378.55
+    }
+  ],
+  "uncategorized_flags": [
+    {
+      "date": "2026-03-25",
+      "source": "US_Card",
+      "reference_id": "TXN-1180",
+      "description": "POS DEBIT 8841 UNKNOWN VENDOR",
+      "amount_usd": -64.2
+    },
+    {
+      "date": "2026-07-18",
+      "source": "UK_Bank",
+      "reference_id": "CARD-905",
+      "description": "WIRE REF 9912 MISC TRANSFER",
+      "amount_usd": -139.7
+    }
+  ],
+  "duplicates_removed": [
+    {
+      "Date_ISO": "2026-01-09",
+      "Source": "PayPal",
+      "Reference_ID": "PP-88201",
+      "Description": "Payment from Beacon Digital LLC",
+      "Original_Amount": "850.00",
+      "Currency": "USD",
+      "Amount_USD": "850.00",
+      "Duplicate_Reason": "Duplicate (Source+Reference_ID+Date+Amount) match: PP-88201"
+    },
+    {
+      "Date_ISO": "2026-02-28",
+      "Source": "US_Card",
+      "Reference_ID": "TXN-1091",
+      "Description": "figma professional plan",
+      "Original_Amount": "-15.00",
+      "Currency": "USD",
+      "Amount_USD": "-15.00",
+      "Duplicate_Reason": "Duplicate (Source+Reference_ID+Date+Amount) match: TXN-1091"
+    },
+    {
+      "Date_ISO": "2026-05-03",
+      "Source": "US_Card",
+      "Reference_ID": "TXN-1290",
+      "Description": "OPENAI API USAGE",
+      "Original_Amount": "-22.10",
+      "Currency": "USD",
+      "Amount_USD": "-22.10",
+      "Duplicate_Reason": "Duplicate (Source+Reference_ID+Date+Amount) match: TXN-1290"
+    }
+  ]
+}

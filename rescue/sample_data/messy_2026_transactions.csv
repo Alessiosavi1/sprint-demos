@@ -1,0 +1,41 @@
+Date,Source,Reference_ID,Description,Amount,Currency,Notes
+2026-01-05,Stripe,ch_3Qx01A,"  Client Retainer - Northstar Labs  ","$1,450.00",USD,Invoice #2026-001
+01/05/2026,Stripe,fee_3Qx01A,"Stripe Processing Fee - ch_3Qx01A","-$42.35",USD,Auto-deducted fee
+06/01/2026,UK_Bank,BACS-9012,"  GITHUB INC SUBSCRIPTION  ","-£16.00",GBP,Monthly Pro plan
+2026-01-09,PayPal,PP-88201,"Payment from  Beacon Digital LLC","$850.00",USD,Sprint milestone 1
+01/09/2026,PayPal,PP-88201-F,"PayPal Fee - Goods & Services","-$29.75",USD,Merchant fee
+01/09/2026,PayPal,PP-88201,"Payment from  Beacon Digital LLC","$850.00",USD,Duplicate export row
+14-Jan-2026,EU_Bank,SEPA-4410,"  HETZNER ONLINE GMBH  ","-€24,50",EUR,Cloud VPS hosting
+2026/01/22,US_Card,TXN-1008,"Google Workspace Business Std","($14.40)",USD,Email & Drive
+28/01/2026,UK_Bank,DD-5510,"  VODAFONE BUSINESS FIBER  ","-£42.00",GBP,Office internet
+02/03/2026,Stripe,ch_3Qx09B,"  Etsy Shop Payout - Digital Pack  ","$320.00",USD,Jan batch
+02/03/2026,Stripe,fee_3Qx09B,"Stripe Processing Fee - ch_3Qx09B","-$9.58",USD,Processing fee
+2026-02-11,US_Card,TXN-1044,"  META ADS * CAMPAIGN Q1  ","-$115.00",USD,Lead gen test
+14/02/2026,EU_Bank,SEPA-4492,"  TRAINLINE EU - CLIENT MTG  ","-€68,00",EUR,Milan-Turin rail
+2026-02-18,PayPal,PP-88940,"  REFUND - Partial Credit Beacon Digital  ","-$150.00",USD,Scope adjustment
+22-Feb-2026,UK_Bank,CARD-771,"  APPLE STORE - USB-C DOCK  ","-£79.00",GBP,Desk hardware
+2026-02-28,US_Card,TXN-1091,"  FIGMA PROFESSIONAL PLAN  ","-$15.00",USD,Design tool
+2026-02-28,US_Card,TXN-1091,"  figma professional plan  ","-$15.00",USD,Duplicate bank sync
+03/04/2026,Stripe,ch_3Qx21C,"Website Performance Audit - Harbor Co","$640.00",USD,Invoice #2026-004
+03/04/2026,Stripe,fee_3Qx21C,"Stripe Processing Fee - ch_3Qx21C","-$18.86",USD,Auto-deducted fee
+11/03/2026,EU_Bank,SEPA-4577,"  AVV. ROSSI LEGAL - CONTRACT REVIEW ","-€180,00",EUR,MSA review
+2026-03-19,US_Card,TXN-1155,"  AMAZON WEB SERVICES EMEA  ","-$38.45",USD,S3 & Lambda
+2026-03-25,US_Card,TXN-1180,"  POS DEBIT 8841 UNKNOWN VENDOR  ","-$64.20",USD,Check paper receipt
+04/02/2026,PayPal,PP-89412,"  Consulting - Evergreen Retail  ","$1,120.00",USD,Invoice #2026-006
+04/02/2026,PayPal,PP-89412-F,"PayPal Fee - Cross-Border G&S","-$48.62",USD,Merchant fee
+09/04/2026,UK_Bank,BACS-9401,"  ADOBE CREATIVE CLOUD  ","-£56.98",GBP,Monthly license
+15-Apr-2026,EU_Bank,SEPA-4680,"  Client Payment - Atelier Nord GmbH  ","€950,00",EUR,SEPA transfer
+2026-04-22,US_Card,TXN-1231,"  UBER TRIP - AIRPORT CLIENT VISIT  ","-$44.80",USD,Airport transfer
+2026-05-03,US_Card,TXN-1290,"  OPENAI API USAGE  ","-$22.10",USD,Dev API billing
+05/03/2026,US_Card,TXN-1290,"  OPENAI API USAGE ","-$22.10",USD,Duplicate CSV line
+12/05/2026,UK_Bank,CARD-812,"  AMAZON UK - ERGONOMIC MOUSE  ","-£54.50",GBP,Office hardware
+19-May-2026,EU_Bank,SEPA-4799,"  MAILCHIMP MARKETING STANDARD  ","-€29,00",EUR,Newsletter tool
+2026-06-01,Stripe,ch_3Qx55D,"  Automation Sprint - Solis Logistics  ","$1,280.00",USD,Invoice #2026-009
+06/01/2026,Stripe,fee_3Qx55D,"Stripe Processing Fee - ch_3Qx55D","-$37.42",USD,Auto-deducted fee
+06/08/2026,US_Card,TXN-1360,"  AMAZON MARKETPLACE REFUND  ","$54.50",USD,Returned damaged item
+17/06/2026,UK_Bank,BACS-9822,"  UPWORK CONTRACTOR - QA REVIEW  ","-£145.00",GBP,External QA help
+2026-06-24,EU_Bank,SEPA-4911,"  WISE BANK WIRE FEE  ","-€4,85",EUR,Bank transfer fee
+07/02/2026,PayPal,PP-90120,"  Data Cleanup Project - Copperline  ","$490.00",USD,Invoice #2026-011
+07/02/2026,PayPal,PP-90120-F,"PayPal Fee - Goods & Services","-$17.55",USD,Merchant fee
+18/07/2026,UK_Bank,CARD-905,"  WIRE REF 9912 MISC TRANSFER  ","-£110.00",GBP,Verify business split
+2026-07-29,US_Card,TXN-1488,"  CLOUDFLARE PRO + DOMAIN RENEWAL  ","-$34.99",USD,Infrastructure

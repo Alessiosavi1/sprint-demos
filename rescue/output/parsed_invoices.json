@@ -1,0 +1,83 @@
+{
+  "disclaimer": "Technical data parsing, PDF/CSV conversion, and spreadsheet organization only \u2014 not certified tax, legal, or accounting advice.",
+  "input_file": "messy_invoices.txt",
+  "invoices_parsed": 5,
+  "reconciliation_passed": 4,
+  "reconciliation_mismatches": 1,
+  "flagged_invoices": [
+    {
+      "Invoice_ID": "INV-2026-884",
+      "Date_ISO": "2026-06-11",
+      "Vendor": "SOLIS LOGISTICS & FREIGHT CO.",
+      "Currency": "USD",
+      "Subtotal": "620.00",
+      "Tax": "49.60",
+      "Expected_Total": "669.60",
+      "Printed_Total": "679.60",
+      "Discrepancy": "10.00",
+      "Reconciliation_Status": "MISMATCH_FLAGGED"
+    }
+  ],
+  "records": [
+    {
+      "Invoice_ID": "NS-2026-0412",
+      "Date_ISO": "2026-03-14",
+      "Vendor": "NORTHSTAR CLOUD INFRASTRUCTURE INC.",
+      "Currency": "USD",
+      "Subtotal": "220.00",
+      "Tax": "17.60",
+      "Expected_Total": "237.60",
+      "Printed_Total": "237.60",
+      "Discrepancy": "0.00",
+      "Reconciliation_Status": "PASS"
+    },
+    {
+      "Invoice_ID": "HETZ-992104",
+      "Date_ISO": "2026-04-02",
+      "Vendor": "Hetzner Online GmbH",
+      "Currency": "EUR",
+      "Subtotal": "47.50",
+      "Tax": "9.03",
+      "Expected_Total": "56.53",
+      "Printed_Total": "56.53",
+      "Discrepancy": "0.00",
+      "Reconciliation_Status": "PASS"
+    },
+    {
+      "Invoice_ID": "HDT-2026-771",
+      "Date_ISO": "2026-05-19",
+      "Vendor": "HARBOR DESIGN TOOLS LTD (UK)",
+      "Currency": "GBP",
+      "Subtotal": "160.00",
+      "Tax": "32.00",
+      "Expected_Total": "192.00",
+      "Printed_Total": "192.00",
+      "Discrepancy": "0.00",
+      "Reconciliation_Status": "PASS"
+    },
+    {
+      "Invoice_ID": "INV-2026-884",
+      "Date_ISO": "2026-06-11",
+      "Vendor": "SOLIS LOGISTICS & FREIGHT CO.",
+      "Currency": "USD",
+      "Subtotal": "620.00",
+      "Tax": "49.60",
+      "Expected_Total": "669.60",
+      "Printed_Total": "679.60",
+      "Discrepancy": "10.00",
+      "Reconciliation_Status": "MISMATCH_FLAGGED"
+    },
+    {
+      "Invoice_ID": "BPL-0049",
+      "Date_ISO": "2026-07-03",
+      "Vendor": "BRIGHTPATH LEGAL CONSULTING LLP",
+      "Currency": "USD",
+      "Subtotal": "450.00",
+      "Tax": "0.00",
+      "Expected_Total": "450.00",
+      "Printed_Total": "450.00",
+      "Discrepancy": "0.00",
+      "Reconciliation_Status": "PASS"
+    }
+  ]
+}
